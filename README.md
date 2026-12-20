@@ -1,1 +1,1 @@
-# salam-updates
+# salom-updates
