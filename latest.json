@@ -1,7 +1,7 @@
 {
-  "bundle": "4.3.1",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.3.1.zip",
-  "checksum": "cf0d45e5465d559bedef1df11a12c64686ef548d0c31936d7d422880939a357c",
+  "bundle": "4.3.2",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.3.2.zip",
+  "checksum": "49482514029fdedd5ec72f3fb8dfa6451bf4a0935ddc5e3bb2a6b7648114a569",
   "minNative": 6,
-  "note": "Native voices: Listen now speaks Uzbek, Russian and English like a local, and every phrase has a play button"
+  "note": "Longer audio guide: every place now tells its full story, with native voices in Uzbek, Russian and English"
 }
