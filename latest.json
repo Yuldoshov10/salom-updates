@@ -1,6 +1,7 @@
 {
-  "bundle": "4.2.0",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.2.0.zip",
-  "checksum": "11fde8ab51bc5cbebe4321d7d4ac4f9689564b911abe4d35212a8b807c192794",
-  "minNative": 6
+  "bundle": "4.2.1",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.2.1.zip",
+  "checksum": "87b3c38452087c4652c7546135685b9f73c2deda480028ceebb9116e7a8252ea",
+  "minNative": 6,
+  "note": "New photos for 32 more places. Close and reopen Salom Uzbekistan to see them."
 }
