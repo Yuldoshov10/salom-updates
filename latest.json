@@ -1,7 +1,7 @@
 {
-  "bundle": "4.2.2",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.2.2.zip",
-  "checksum": "d5a5a13a450716c7a6f085cca67b5b1027fa2b5088251005e3fd0e898af4ff21",
+  "bundle": "4.3.0",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.3.0.zip",
+  "checksum": "b29ee3ab3ec8d73d95dc72c3d289895c7a2a995bcf4f58285dd4a32f5e67c253",
   "minNative": 6,
-  "note": "Every place now has a photo. Close and reopen Salom Uzbekistan to see them."
+  "note": "New: offline maps, walking routes, nearby ATMs and toilets, Yandex Go taxi, prices, events, trip diary and camera translator"
 }
