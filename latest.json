@@ -1,7 +1,7 @@
 {
-  "bundle": "4.3.0",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.3.0.zip",
-  "checksum": "b29ee3ab3ec8d73d95dc72c3d289895c7a2a995bcf4f58285dd4a32f5e67c253",
+  "bundle": "4.3.1",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.3.1.zip",
+  "checksum": "cf0d45e5465d559bedef1df11a12c64686ef548d0c31936d7d422880939a357c",
   "minNative": 6,
-  "note": "New: offline maps, walking routes, nearby ATMs and toilets, Yandex Go taxi, prices, events, trip diary and camera translator"
+  "note": "Native voices: Listen now speaks Uzbek, Russian and English like a local, and every phrase has a play button"
 }
