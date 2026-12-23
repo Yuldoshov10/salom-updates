@@ -1,7 +1,7 @@
 {
-  "bundle": "4.4.1",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.1.zip",
-  "checksum": "0c815e0e97e542a3c7338ef601bce37191b16ef2be8fef5d32d03b13bc95dd86",
+  "bundle": "4.4.2",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.2.zip",
+  "checksum": "caf2b6cff1d6c667df2133ab22552025931911c8b99dc2199a688df25b15b5bc",
   "minNative": 6,
-  "note": "New: optional account with cloud backup (in Settings)"
+  "note": "New: first and last name on sign-up, and a welcome message"
 }
