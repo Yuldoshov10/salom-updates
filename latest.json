@@ -1,7 +1,7 @@
 {
-  "bundle": "4.3.2",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.3.2.zip",
-  "checksum": "49482514029fdedd5ec72f3fb8dfa6451bf4a0935ddc5e3bb2a6b7648114a569",
+  "bundle": "4.4.0",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.0.zip",
+  "checksum": "7335a462127324fabd232a33d6b559d60e0d8100fe1b3b1879d585cc2fb22916",
   "minNative": 6,
-  "note": "Longer audio guide: every place now tells its full story, with native voices in Uzbek, Russian and English"
+  "note": "New: Settings (gear at the top) with language, dark mode, text size, voice speed and offline downloads"
 }
