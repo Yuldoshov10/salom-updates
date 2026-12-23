@@ -1,7 +1,7 @@
 {
-  "bundle": "4.4.4",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.4.zip",
-  "checksum": "cb82720e119e16b78289eb9f434cf30f92552851c99b18adcda3b8812dc58e3b",
+  "bundle": "4.4.5",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.5.zip",
+  "checksum": "93146fb71190b8f2d380e36a1cdb03b58202410a579a09d265a1bf121a9c519f",
   "minNative": 6,
-  "note": "Email verification code when creating an account"
+  "note": "Forgot password is back (code by email)"
 }
