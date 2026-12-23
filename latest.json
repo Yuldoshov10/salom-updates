@@ -1,7 +1,7 @@
 {
-  "bundle": "4.4.2",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.2.zip",
-  "checksum": "caf2b6cff1d6c667df2133ab22552025931911c8b99dc2199a688df25b15b5bc",
+  "bundle": "4.4.3",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.3.zip",
+  "checksum": "d576dd242f79a19b10272e2c081c16d079f58be41a3f91ee52fee1ef078b425d",
   "minNative": 6,
-  "note": "New: first and last name on sign-up, and a welcome message"
+  "note": "Faster updates: download progress and a Restart now button"
 }
