@@ -1,7 +1,7 @@
 {
-  "bundle": "4.4.0",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.0.zip",
-  "checksum": "7335a462127324fabd232a33d6b559d60e0d8100fe1b3b1879d585cc2fb22916",
+  "bundle": "4.4.1",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.1.zip",
+  "checksum": "0c815e0e97e542a3c7338ef601bce37191b16ef2be8fef5d32d03b13bc95dd86",
   "minNative": 6,
-  "note": "New: Settings (gear at the top) with language, dark mode, text size, voice speed and offline downloads"
+  "note": "New: optional account with cloud backup (in Settings)"
 }
