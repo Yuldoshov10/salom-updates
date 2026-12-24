@@ -1,7 +1,7 @@
 {
-  "bundle": "4.4.5",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.5.zip",
-  "checksum": "93146fb71190b8f2d380e36a1cdb03b58202410a579a09d265a1bf121a9c519f",
+  "bundle": "4.4.6",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.6.zip",
+  "checksum": "e47e11659052d78078de0e25669ddfe85c273d730754700a3a0af808d0f042df",
   "minNative": 6,
-  "note": "Forgot password is back (code by email)"
+  "note": "Smarter trip planner: timed day plans, walking or taxi, show on map"
 }
