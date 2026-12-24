@@ -1,7 +1,7 @@
 {
-  "bundle": "4.7.0",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.7.0.zip",
-  "checksum": "6b87a68f17c789c291f726b0c2cb0eda718bfad0233d540cfa266bf45b1be219",
+  "bundle": "4.7.1",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.7.1.zip",
+  "checksum": "34eebc27923d2ce2818b0f058664c6a041de78af6ec01bb36aabc950b43d8fc2",
   "minNative": 6,
-  "note": "Speak-or-type translator, hotels nearby, voice questions"
+  "note": "New: Imam al-Bukhari Memorial Complex"
 }
