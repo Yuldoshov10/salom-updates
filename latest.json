@@ -1,7 +1,7 @@
 {
-  "bundle": "4.4.6",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.4.6.zip",
-  "checksum": "e47e11659052d78078de0e25669ddfe85c273d730754700a3a0af808d0f042df",
+  "bundle": "4.5.0",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.5.0.zip",
+  "checksum": "bdd0ceff74bbcf308c681a422e5ec035624f881ab9b7b315dca96e7146f381e5",
   "minNative": 6,
-  "note": "Smarter trip planner: timed day plans, walking or taxi, show on map"
+  "note": "New: currency converter, bargaining helper, trains, visa, food guide, badges"
 }
