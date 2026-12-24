@@ -1,7 +1,7 @@
 {
-  "bundle": "4.5.1",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.5.1.zip",
-  "checksum": "ae451305688fb3e055d510af32e9eb8e1e725c05c63c3b01672dde15fed500a0",
+  "bundle": "4.6.0",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.6.0.zip",
+  "checksum": "a10ffe0d90238cd81232756751ebb7f87e6460a27a3008988109928c161e4322",
   "minNative": 6,
-  "note": "New: currency converter, bargaining helper, trains, visa, food guide, badges"
+  "note": "New: reminders for trains and a home-screen widget (needs app 4.6)"
 }
