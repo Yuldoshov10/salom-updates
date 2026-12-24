@@ -1,7 +1,7 @@
 {
-  "bundle": "4.5.0",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.5.0.zip",
-  "checksum": "bdd0ceff74bbcf308c681a422e5ec035624f881ab9b7b315dca96e7146f381e5",
+  "bundle": "4.5.1",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.5.1.zip",
+  "checksum": "ae451305688fb3e055d510af32e9eb8e1e725c05c63c3b01672dde15fed500a0",
   "minNative": 6,
   "note": "New: currency converter, bargaining helper, trains, visa, food guide, badges"
 }
