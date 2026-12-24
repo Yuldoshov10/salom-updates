@@ -1,7 +1,7 @@
 {
-  "bundle": "4.6.1",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.6.1.zip",
-  "checksum": "7685e580f1f0cef40dec6c4d0d2d83b49e00a1e35e9ec329cf02d6ac65d6733d",
+  "bundle": "4.7.0",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.7.0.zip",
+  "checksum": "6b87a68f17c789c291f726b0c2cb0eda718bfad0233d540cfa266bf45b1be219",
   "minNative": 6,
-  "note": "AI guide (hidden until server is set up)"
+  "note": "Speak-or-type translator, hotels nearby, voice questions"
 }
