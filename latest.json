@@ -1,7 +1,7 @@
 {
-  "bundle": "4.6.0",
-  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.6.0.zip",
-  "checksum": "a10ffe0d90238cd81232756751ebb7f87e6460a27a3008988109928c161e4322",
+  "bundle": "4.6.1",
+  "url": "https://raw.githubusercontent.com/Yuldoshov10/salom-updates/main/bundles/4.6.1.zip",
+  "checksum": "7685e580f1f0cef40dec6c4d0d2d83b49e00a1e35e9ec329cf02d6ac65d6733d",
   "minNative": 6,
-  "note": "New: reminders for trains and a home-screen widget (needs app 4.6)"
+  "note": "AI guide (hidden until server is set up)"
 }
